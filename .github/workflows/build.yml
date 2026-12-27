@@ -13,9 +13,9 @@ jobs:
         run: |
           $ANDROID_NDK_LATEST_HOME/ndk-build NDK_PROJECT_PATH=. APP_BUILD_SCRIPT=Android.mk NDK_APPLICATION_MK=Application.mk
           mkdir out
-          cp libs/armeabi-v7a/libHitPulset.so out/libHitPulset32.so
-          cp libs/arm64-v8a/libHitPulset.so out/libHitPulset64.so
+          cp libs/armeabi-v7a/libHitPulse.so out/libHitPulse32.so
+          cp libs/arm64-v8a/libHitPulse.so out/libHitPulse64.so
       - uses: actions/upload-artifact@v4
         with:
-          name: HitPulset
-          path: out/￼Enter
+          name: HitPulse
+          path: out/
